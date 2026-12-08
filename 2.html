@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+        input {
+            display: block;
+            margin: 10px 0;
+            padding: 8px;
+            border: 2px solid gray;
+        }
+        input:valid {
+            border-color: green;
+        }
+        input:invalid {
+            border-color: red;
+        }
+        button {
+            padding: 10px;
+            background: blue;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" required minlength="3"
+               placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" required
+               placeholder="Enter your email">
+
+        <label>Age:</label>
+        <input type="number" min="18" max="60" required
+               placeholder="Enter your age">
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
